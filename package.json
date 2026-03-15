@@ -1,0 +1,9 @@
+{
+  "name": "lab06-typescript",
+  "version": "1.0.0",
+  "description": "COMP 3213 Lab 06 - TypeScript",
+  "private": true,
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
